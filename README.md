@@ -97,8 +97,7 @@ GPS tracking, connected devices, telemetry, and fleet-management systems.
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=THEDANIIEL&show_icons=true&hide_border=true&theme=tokyonight&bg_color=020617&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=THEDANIIEL&layout=compact&hide_border=true&theme=tokyonight&bg_color=020617&title_color=38BDF8&text_color=C9D1D9"/>
 <img width="80%" src="https://github-readme-streak-stats.herokuapp.com?user=THEDANIIEL&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8"/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=THEDANIIEL&bg_color=020617&color=C9D1D9&line=38BDF8&point=A78BFA&area=true&hide_border=true"/>
-</div>07 / Current Focus
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=THEDANIIEL&bg_color=020617&color=C9D1D9&line=38BDF8&point=A78BFA&area=true&hide_border=true"/></div>07 / Current Focus
 <div align="center">
 <img src="https://img.shields.io/badge/RESEARCH-LLM%20Architectures-38BDF8?style=flat-square"/>
 <img src="https://img.shields.io/badge/ENGINEERING-High--Performance%20AI-A78BFA?style=flat-square"/>
