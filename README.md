@@ -208,12 +208,12 @@ Open-source admin dashboard for Ory Kratos, Hydra and Keto.<br/><br/>
 
 <div align="center">
 
-<img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=THEDANIIEL&show_icons=true&icon_color=A78BFA&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=C9D1D9"/>
-<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=THEDANIIEL&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=C9D1D9"/>
+<img height="180" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=THEDANIIEL&show_icons=true&icon_color=A78BFA&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=C9D1D9"/>
+<img height="180" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=THEDANIIEL&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=C9D1D9"/>
 
 <img width="80%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=THEDANIIEL&hide_border=true&background=020617&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=94A3B8"/>
 
-<img width="100%" alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=THEDANIIEL&bg_color=020617&color=C9D1D9&line=38BDF8&point=A78BFA&area=true&hide_border=true"/>
+<img width="100%" alt="Activity graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=THEDANIIEL&bg_color=020617&color=C9D1D9&line=38BDF8&point=A78BFA&area=true&hide_border=true"/>
 
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=THEDANIIEL&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS"/>
 
