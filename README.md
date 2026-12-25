@@ -8,39 +8,100 @@
 <p align="center"><a href="LINKEDIN_URL">LinkedIn</a> · <a href="mailto:YOU@EXAMPLE.COM">Email</a> · <a href="CV_URL">CV</a></p>
 -->
 
-## 🪪 Model Card
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
 
-```yaml
-model: daniel-khozaie
-tasks: [llm-inference, post-training, rag, agents, quant-research]
-languages: [go, python, typescript, c++]
-pipeline: research -> engineer -> optimize -> scale
-deployed_in: [zingup, ezztrip, votz, abrso]
-```
+<h2 align="center">◈ Research & Engineering ◈</h2>
 
-## 🧬 Architecture
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🧠 AI & LLM Systems</h3>
+<ul>
+<li>Transformer architectures and LLM serving</li>
+<li>Fine-tuning, adaptation and evaluation</li>
+<li>AI agents and orchestration</li>
+<li>Retrieval and knowledge systems</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🔬 Model Research</h3>
+<ul>
+<li>Training pipelines and experimentation</li>
+<li>Open-weight model ecosystems</li>
+<li>Training efficiency and reproducibility</li>
+<li>Model behavior and benchmarking</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">⚡ Performance Engineering</h3>
+<ul>
+<li>Quantization and KV-cache optimization</li>
+<li>Memory efficiency and GPU utilization</li>
+<li>Throughput and latency trade-offs</li>
+<li>Inference and serving optimization</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">📈 Quantitative Finance</h3>
+<ul>
+<li>Quantitative research and statistical modeling</li>
+<li>Strategy development and backtesting</li>
+<li>Time-series and risk modeling</li>
+<li>Market-data infrastructure</li>
+</ul>
+</td>
+</tr>
+</table>
 
-```mermaid
-flowchart LR
-    R["🔬 Research<br/>LLMs · training · evaluation"] --> E["⚙️ Engineering<br/>distributed systems · data"]
-    E --> O["⚡ Optimization<br/>KV cache · quantization"]
-    O --> P["🚀 Products<br/>Zingup · EzzTrip · Votz · Abrso"]
-    Q["📈 Quant Finance<br/>time series · risk"] --> E
-    P -. feedback .-> R
-```
 
-## 🏁 Checkpoints
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
 
-| # | Project | Area |
-|:-:|---|:-:|
-| `01` | **[moe-routing-drift-bench](https://github.com/THEDANIIEL/moe-routing-drift-bench)**<br/>How quantization changes expert routing in MoE models | `quantization` |
-| `02` | **[industrial-rag-qa](https://github.com/THEDANIIEL/industrial-rag-qa)**<br/>Refused all 8 unanswerable eval questions; 2 false refusals out of 12 answerable | `rag` |
-| `03` | **[ory-ui-console](https://github.com/THEDANIIEL/ory-ui-console)**<br/>Admin dashboard for Ory Kratos, Hydra and Keto | `product` |
-| `04` | **[livelora](https://github.com/THEDANIIEL/livelora)**<br/>KV-cache migration across LoRA updates, from the paper | `inference` |
-| `05` | **[cross-model-kv-transfer](https://github.com/THEDANIIEL/cross-model-kv-transfer)**<br/>Closed-form KV-cache transfer within a model family | `inference` |
-| `06` | **[grpo-hallucination-audit](https://github.com/THEDANIIEL/grpo-hallucination-audit)**<br/>GRPO variants and a hallucination audit | `post-training` |
+<h2 align="center">◈ Selected Work ◈</h2>
 
-## 🧰 Dependencies
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🧭 <a href="https://github.com/THEDANIIEL/moe-routing-drift-bench">MoE Routing Drift Bench</a></h3>
+Measures how quantization changes expert routing in MoE models.<br/><br/>
+<code>Quantization</code> <code>MoE</code> <code>Benchmarking</code>
+</td>
+<td width="50%" valign="top">
+<h3>📚 <a href="https://github.com/THEDANIIEL/industrial-rag-qa">Industrial RAG QA</a></h3>
+Cited answers with abstention: refused all 8 unanswerable eval questions, with 2 false refusals out of 12 answerable.<br/><br/>
+<code>RAG</code> <code>Evaluation</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>⚡ <a href="https://github.com/THEDANIIEL/livelora">LiveLoRA</a></h3>
+KV-cache migration across LoRA adapter updates, implemented from the paper.<br/><br/>
+<code>Inference</code> <code>LoRA</code> <code>KV Cache</code>
+</td>
+<td width="50%" valign="top">
+<h3>🔁 <a href="https://github.com/THEDANIIEL/cross-model-kv-transfer">Cross-Model KV Transfer</a></h3>
+Closed-form KV-cache transfer between models in the same family.<br/><br/>
+<code>Transformers</code> <code>RoPE</code> <code>NumPy</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🔬 <a href="https://github.com/THEDANIIEL/grpo-hallucination-audit">GRPO Hallucination Audit</a></h3>
+GRPO variants plus an audit of hallucination and abstention.<br/><br/>
+<code>RL</code> <code>Post-training</code>
+</td>
+<td width="50%" valign="top">
+<h3>🛡️ <a href="https://github.com/THEDANIIEL/ory-ui-console">Ory Console</a></h3>
+Open-source admin dashboard for Ory Kratos, Hydra and Keto.<br/><br/>
+<code>Next.js</code> <code>React</code> <code>Auth</code>
+</td>
+</tr>
+</table>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
+
+<h2 align="center">◈ Tech Stack ◈</h2>
 
 <div align="center">
 
@@ -87,7 +148,9 @@ flowchart LR
 
 </div>
 
-## 📡 Telemetry
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
+
+<h2 align="center">◈ GitHub Stats ◈</h2>
 
 <div align="center">
 
