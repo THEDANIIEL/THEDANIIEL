@@ -166,5 +166,3 @@ Open-source admin dashboard for Ory Kratos, Hydra and Keto.<br/><br/>
 </div>
 
 ---
-
-<p align="center"><code>&lt;|end_of_profile|&gt;</code></p>
