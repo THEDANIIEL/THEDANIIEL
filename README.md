@@ -1,143 +1,46 @@
 <div align="center">
 
-<img width="100%" alt="Daniel Khozaie, AI Engineer" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:0F172A,100:172554&text=DANIEL%20KHOZAIE&fontColor=E2E8F0&fontSize=55&fontAlignY=45&desc=AI%20ENGINEER%20%7C%20ML%20RESEARCHER%20%7C%20QUANT%20DEVELOPER%20%7C%20FOUNDER&descAlignY=65&descSize=16&animation=twinkling"/>
+<img width="100%" alt="Daniel Khozaie: AI engineer, ML researcher, quant developer and founder" src="assets/hero.svg"/>
 
-<img alt="LLM inference, post-training, RAG and agents" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=LLM+Inference+%26+KV-Cache+Reuse;Quantization+%26+Post-Training;RAG+%26+AI+Agents;AI+Research+%C3%97+Distributed+Systems+%C3%97+Quant+Finance;Research.+Engineer.+Optimize.+Scale."/>
+</div>
 
-<p>
-<a href="https://zingup.ir"><img alt="Zingup" src="https://img.shields.io/badge/ZINGUP-7C3AED?style=for-the-badge"/></a>
-<a href="https://ezztrip.com"><img alt="EzzTrip" src="https://img.shields.io/badge/EZZTRIP-0284C7?style=for-the-badge"/></a>
-<a href="https://votz.social"><img alt="Votz" src="https://img.shields.io/badge/VOTZ-10B981?style=for-the-badge"/></a>
-</p>
-
-<!-- Add your links, then move these out of the comment:
-<a href="LINKEDIN_URL"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a>
-<a href="mailto:YOU@EXAMPLE.COM"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="CV_URL"><img alt="CV" src="https://img.shields.io/badge/Download%20CV-F59E0B?style=for-the-badge"/></a>
+<!-- Contacts: add links, then move out of the comment
+<p align="center"><a href="LINKEDIN_URL">LinkedIn</a> · <a href="mailto:YOU@EXAMPLE.COM">Email</a> · <a href="CV_URL">CV</a></p>
 -->
 
-</div>
+## 🪪 Model Card
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
+```yaml
+model: daniel-khozaie
+tasks: [llm-inference, post-training, rag, agents, quant-research]
+languages: [go, python, typescript, c++]
+pipeline: research -> engineer -> optimize -> scale
+deployed_in: [zingup, ezztrip, votz, abrso]
+```
 
-<h2 align="center">◈ Profile ◈</h2>
+## 🧬 Architecture
 
-<div align="center">
+```mermaid
+flowchart LR
+    R["🔬 Research<br/>LLMs · training · evaluation"] --> E["⚙️ Engineering<br/>distributed systems · data"]
+    E --> O["⚡ Optimization<br/>KV cache · quantization"]
+    O --> P["🚀 Products<br/>Zingup · EzzTrip · Votz · Abrso"]
+    Q["📈 Quant Finance<br/>time series · risk"] --> E
+    P -. feedback .-> R
+```
 
-**I build at the intersection of AI research, high-performance systems and quantitative finance,**<br/>from model experiments and inference optimization to distributed infrastructure and AI-native products.
+## 🏁 Checkpoints
 
-<img alt="LLMs & Optimization" src="https://img.shields.io/badge/LLMs%20%26%20Optimization-A78BFA?style=for-the-badge"/> <img alt="High-Performance AI" src="https://img.shields.io/badge/High--Performance%20AI-38BDF8?style=for-the-badge"/> <img alt="Quant Finance" src="https://img.shields.io/badge/Quant%20Finance-10B981?style=for-the-badge"/>
+| # | Project | Area |
+|:-:|---|:-:|
+| `01` | **[moe-routing-drift-bench](https://github.com/THEDANIIEL/moe-routing-drift-bench)**<br/>How quantization changes expert routing in MoE models | `quantization` |
+| `02` | **[industrial-rag-qa](https://github.com/THEDANIIEL/industrial-rag-qa)**<br/>Refused all 8 unanswerable eval questions; 2 false refusals out of 12 answerable | `rag` |
+| `03` | **[ory-ui-console](https://github.com/THEDANIIEL/ory-ui-console)**<br/>Admin dashboard for Ory Kratos, Hydra and Keto | `product` |
+| `04` | **[livelora](https://github.com/THEDANIIEL/livelora)**<br/>KV-cache migration across LoRA updates, from the paper | `inference` |
+| `05` | **[cross-model-kv-transfer](https://github.com/THEDANIIEL/cross-model-kv-transfer)**<br/>Closed-form KV-cache transfer within a model family | `inference` |
+| `06` | **[grpo-hallucination-audit](https://github.com/THEDANIIEL/grpo-hallucination-audit)**<br/>GRPO variants and a hallucination audit | `post-training` |
 
-</div>
-
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
-
-<h2 align="center">◈ Research & Engineering ◈</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">🧠 AI & LLM Systems</h3>
-<ul>
-<li>Transformer architectures and LLM serving</li>
-<li>Fine-tuning, adaptation and evaluation</li>
-<li>AI agents and orchestration</li>
-<li>Retrieval and knowledge systems</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">🔬 Model Research</h3>
-<ul>
-<li>Training pipelines and experimentation</li>
-<li>Open-weight model ecosystems</li>
-<li>Training efficiency and reproducibility</li>
-<li>Model behavior and benchmarking</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">⚡ Performance Engineering</h3>
-<ul>
-<li>Quantization and KV-cache optimization</li>
-<li>Memory efficiency and GPU utilization</li>
-<li>Throughput and latency trade-offs</li>
-<li>Inference and serving optimization</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">📈 Quantitative Finance</h3>
-<ul>
-<li>Quantitative research and statistical modeling</li>
-<li>Strategy development and backtesting</li>
-<li>Time-series and risk modeling</li>
-<li>Market-data infrastructure</li>
-</ul>
-</td>
-</tr>
-</table>
-
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
-
-<h2 align="center">◈ Selected Work ◈</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🧭 <a href="https://github.com/THEDANIIEL/moe-routing-drift-bench">MoE Routing Drift Bench</a></h3>
-Measures how quantization changes expert routing in MoE models.<br/><br/>
-<code>Quantization</code> <code>MoE</code> <code>Benchmarking</code>
-</td>
-<td width="50%" valign="top">
-<h3>📚 <a href="https://github.com/THEDANIIEL/industrial-rag-qa">Industrial RAG QA</a></h3>
-Cited answers with abstention: refused all 8 unanswerable eval questions, with 2 false refusals out of 12 answerable.<br/><br/>
-<code>RAG</code> <code>Evaluation</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>⚡ <a href="https://github.com/THEDANIIEL/livelora">LiveLoRA</a></h3>
-KV-cache migration across LoRA adapter updates, implemented from the paper.<br/><br/>
-<code>Inference</code> <code>LoRA</code> <code>KV Cache</code>
-</td>
-<td width="50%" valign="top">
-<h3>🔁 <a href="https://github.com/THEDANIIEL/cross-model-kv-transfer">Cross-Model KV Transfer</a></h3>
-Closed-form KV-cache transfer between models in the same family.<br/><br/>
-<code>Transformers</code> <code>RoPE</code> <code>NumPy</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🔬 <a href="https://github.com/THEDANIIEL/grpo-hallucination-audit">GRPO Hallucination Audit</a></h3>
-GRPO variants plus an audit of hallucination and abstention.<br/><br/>
-<code>RL</code> <code>Post-training</code>
-</td>
-<td width="50%" valign="top">
-<h3>🛡️ <a href="https://github.com/THEDANIIEL/ory-ui-console">Ory Console</a></h3>
-Open-source admin dashboard for Ory Kratos, Hydra and Keto.<br/><br/>
-<code>Next.js</code> <code>React</code> <code>Auth</code>
-</td>
-</tr>
-</table>
-
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
-
-<h2 align="center">◈ Ventures ◈</h2>
-
-| Venture | What it does |
-|---|---|
-| 🤖 **[Zingup](https://zingup.ir)** | AI sales agents, CRM and multi-channel marketing automation |
-| ✈️ **[EzzTrip](https://ezztrip.com)** | Accommodation booking and property management |
-| 📈 **[Votz](https://votz.social)** | Social prediction network |
-| 🛰️ **Abrso** | GPS tracking, telemetry and fleet management |
-
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
-
-<h2 align="center">◈ Tech Stack ◈</h2>
+## 🧰 Dependencies
 
 <div align="center">
 
@@ -184,27 +87,7 @@ Open-source admin dashboard for Ory Kratos, Hydra and Keto.<br/><br/>
 
 </div>
 
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
-
-<h2 align="center">◈ Systems I Build ◈</h2>
-
-<div align="center">
-
-| 🧠 Model Layer | ⚙️ Systems Layer | 🚀 Product Layer |
-|:---:|:---:|:---:|
-| LLMs and training | Distributed services | AI-native SaaS |
-| Fine-tuning | Event-driven systems | Marketing automation |
-| Inference optimization | Cloud infrastructure | Travel technology |
-| Evaluation | Data platforms | Social products |
-| Open models | High-throughput pipelines | IoT and GPS |
-
-</div>
-
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
-
-<h2 align="center">◈ GitHub Stats ◈</h2>
+## 📡 Telemetry
 
 <div align="center">
 
@@ -219,14 +102,6 @@ Open-source admin dashboard for Ory Kratos, Hydra and Keto.<br/><br/>
 
 </div>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,50:A78BFA,100:10B981"/>
+---
 
-<div align="center">
-
-<code>RESEARCH</code> ◈ <code>ENGINEER</code> ◈ <code>OPTIMIZE</code> ◈ <code>SCALE</code>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:172554,50:0F172A,100:020617"/>
-
-<sub>Building intelligent systems. Exploring what's next.</sub>
-
-</div>
+<p align="center"><code>&lt;|end_of_profile|&gt;</code></p>
